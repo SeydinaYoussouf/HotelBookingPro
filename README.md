@@ -30,7 +30,8 @@ cd HotelBookingPro
 3. Exécuter le script principal :
 
 ```bash
-python main.py
+python main.py # sur windows 
+python3 main.py # sur Linux 
 ```
 
 ## Exemple d'exécution
